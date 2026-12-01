@@ -1,8 +1,8 @@
 class Atf < Formula
   desc "Automated testing framework"
   homepage "https://github.com/freebsd/atf"
-  url "https://github.com/freebsd/atf/releases/download/atf-0.26.1/atf-0.26.1.tar.gz"
-  sha256 "95b9755134842da125c58d93582e78d357c6bef11e856c7af2eb5bacbdf9edc7"
+  url "https://github.com/freebsd/atf/releases/download/atf-0.27.0/atf-0.27.0.tar.gz"
+  sha256 "6c3b7f21ed3a21703616c00594ba26ef4376ceccccced8f297776555f5526c92"
   license "BSD-2-Clause"
   compatibility_version 1
   head "https://github.com/freebsd/atf.git", branch: "master"
